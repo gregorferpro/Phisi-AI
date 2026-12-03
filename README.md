@@ -1,4 +1,4 @@
-# PhishGuard AI
+﻿# PhishGuard AI
 
 **Sistema Inteligente para la Detección de Phishing, Spam y Mensajes Fraudulentos mediante Procesamiento de Lenguaje Natural y Machine Learning.**
 
