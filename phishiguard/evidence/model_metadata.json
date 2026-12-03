@@ -1,0 +1,72 @@
+{
+  "model_key": "logistic_regression",
+  "model_display_name": "Regresión Logística",
+  "algorithm": "LogisticRegression",
+  "trained_at": "2026-10-28T15:32:07+00:00",
+  "random_state": 42,
+  "test_size": 0.2,
+  "train_size": 14016,
+  "test_size_records": 3505,
+  "train_class_distribution": {
+    "legitimo": 8782,
+    "phishing": 5234
+  },
+  "test_class_distribution": {
+    "legitimo": 2196,
+    "phishing": 1309
+  },
+  "classes": {
+    "0": "legitimo",
+    "1": "phishing"
+  },
+  "vocabulary_size": 50000,
+  "vectorizer_params": {
+    "max_df": 0.95,
+    "max_features": 50000,
+    "min_df": 2,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "stop_words": "english",
+    "sublinear_tf": true
+  },
+  "classifier_params": {
+    "C": 10,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 2000,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": 42,
+    "solver": "liblinear",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "selection_reason": "Mayor F1 de phishing en validación cruzada (0.9781).",
+  "dataset": {
+    "name": "Phishing Email Detection (Phishing_Email.csv)",
+    "url": "https://www.kaggle.com/datasets/subhajournal/phishingemails",
+    "license": "GNU LGPL 3.0 (según la ficha del espejo en Hugging Face)",
+    "original_records": 18650,
+    "removed": {
+      "empty_text": 19,
+      "unknown_label": 0,
+      "conflicting_duplicates": 533,
+      "duplicates": 577,
+      "total": 1129
+    },
+    "records": 17521,
+    "class_distribution": {
+      "legitimo": 10978,
+      "phishing": 6543
+    }
+  },
+  "model_file": "phishing_model.joblib",
+  "sha256": "f8198cdc0c78257cb3024d943551a36541f4cfaf0ddc5e2ad2293624f0d3fccb",
+  "size_bytes": 958756
+}

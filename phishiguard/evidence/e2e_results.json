@@ -1,0 +1,142 @@
+{
+  "executed_at": "2026-11-05T00:04:13.265Z",
+  "base_url": "http://localhost:5173",
+  "passed": 23,
+  "failed": 0,
+  "steps": [
+    {
+      "step": "Sin sesión redirige al login",
+      "ok": true,
+      "detail": "http://localhost:5173/login"
+    },
+    {
+      "step": "Login: «Continuar con Google» lleva a Google (solo nombre y correo)",
+      "ok": true,
+      "detail": "redirige a accounts.google.com con scope «openid email profile»"
+    },
+    {
+      "step": "Crear cuenta nueva y ver solo sus propios datos",
+      "ok": true,
+      "detail": "cuenta estudiante1793837006894@example.com creada; historial propio vacío; sesión cerrada"
+    },
+    {
+      "step": "Login con contraseña incorrecta muestra error",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "step": "Login admin/admin y configuración inicial (primera vez)",
+      "ok": true,
+      "detail": "Google ya configurado: no se muestra la configuración inicial"
+    },
+    {
+      "step": "Asistente para vincular Gmail (si Google está configurado)",
+      "ok": true,
+      "detail": "«Vincular Gmail» (un clic) redirige a accounts.google.com (permisos gmail.modify + gmail.send, PKCE S256)"
+    },
+    {
+      "step": "Retorno desde Google con error muestra el motivo",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "step": "Retorno «vinculado» falso no muestra éxito",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "step": "Dashboard carga (estado vacío o con datos)",
+      "ok": true,
+      "detail": "estado vacío mostrado"
+    },
+    {
+      "step": "Validación de campos en el formulario",
+      "ok": true,
+      "detail": "mensajes de validación visibles; no se envió la petición"
+    },
+    {
+      "step": "Analizar ejemplo sospechoso (campos)",
+      "ok": true,
+      "detail": {
+        "label": "PHISHING",
+        "p": 0.9444,
+        "risk": "alto",
+        "id": 1
+      }
+    },
+    {
+      "step": "Analizar ejemplo legítimo (campos)",
+      "ok": true,
+      "detail": {
+        "label": "LEGÍTIMO",
+        "p": 0.01,
+        "risk": "bajo",
+        "id": 2
+      }
+    },
+    {
+      "step": "Correo completo pegado y sin guardar el cuerpo (privacidad)",
+      "ok": true,
+      "detail": {
+        "label": "PHISHING",
+        "p": 0.9444,
+        "sender_extraido": "security-alert@paypa1-support.com",
+        "body_stored": false
+      }
+    },
+    {
+      "step": "Historial: listado, búsqueda, filtro y detalle",
+      "ok": true,
+      "detail": {
+        "filas": 3,
+        "busqueda_Thursday": 1,
+        "filtro_phishing": 2
+      }
+    },
+    {
+      "step": "Eliminar un registro desde el historial",
+      "ok": true,
+      "detail": "análisis #4 eliminado (total 4 → 3)"
+    },
+    {
+      "step": "Estadísticas",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "step": "Dashboard con datos",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "step": "Modelo de IA (métricas reales)",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "step": "Configuración y prueba de conexión",
+      "ok": true,
+      "detail": "aviso de credenciales visible; botón «Vincular Gmail» de un clic visible"
+    },
+    {
+      "step": "Redactar correo sin Gmail vinculado",
+      "ok": true,
+      "detail": "estado mostrado: «Vincule su Gmail para enviar correos»"
+    },
+    {
+      "step": "Modo oscuro",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "step": "Vista móvil (responsive)",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "step": "Cerrar sesión",
+      "ok": true,
+      "detail": "redirigido al login y sesión eliminada"
+    }
+  ]
+}

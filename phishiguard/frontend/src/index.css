@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+
+  --color-navy-50: #f1f5fb;
+  --color-navy-100: #dde6f3;
+  --color-navy-200: #bccbe5;
+  --color-navy-300: #90a8d1;
+  --color-navy-400: #627fb8;
+  --color-navy-500: #42609e;
+  --color-navy-600: #324b82;
+  --color-navy-700: #283d69;
+  --color-navy-800: #1d2e52;
+  --color-navy-900: #14223e;
+  --color-navy-950: #0b1528;
+
+  --animate-fade-in: fade-in 0.35s ease-out both;
+
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+html, body, #root { height: 100%; }
+
+/* Ventana de «correo enviado»: entrada con efecto gelatina */
+@keyframes sent-pop {
+  0% { opacity: 0; transform: scale(0.3, 0.3); }
+  30% { opacity: 1; transform: scale(1.15, 0.85); }
+  45% { transform: scale(0.88, 1.12); }
+  60% { transform: scale(1.06, 0.94); }
+  75% { transform: scale(0.97, 1.03); }
+  90% { transform: scale(1.01, 0.99); }
+  100% { opacity: 1; transform: scale(1, 1); }
+}
+@keyframes sent-jelly-icon {
+  0%, 35% { transform: scale(0); }
+  55% { transform: scale(1.25, 0.8); }
+  70% { transform: scale(0.85, 1.15); }
+  85% { transform: scale(1.06, 0.94); }
+  100% { transform: scale(1, 1); }
+}
+.sent-icon { animation: sent-jelly-icon 0.9s ease-out both; }
+@keyframes sent-check { from { stroke-dasharray: 40; stroke-dashoffset: 40; } to { stroke-dasharray: 40; stroke-dashoffset: 0; } }
+@keyframes sent-ring { from { transform: scale(1); opacity: 0.8; } to { transform: scale(1.8); opacity: 0; } }
+.sent-pop { animation: sent-pop 0.8s ease-out both; transform-origin: center; }
+.sent-check { animation: sent-check 0.5s 0.55s ease-out both; }
+.sent-ring { animation: sent-ring 1.4s 0.6s ease-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .sent-pop, .sent-icon, .sent-check, .sent-ring { animation: none; }
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased dark:bg-[#050b14] dark:text-slate-100;
+}
+
+::selection { @apply bg-emerald-500/25 dark:bg-cyan-400/30; }
+
+/* Fondo «centro de operaciones» del tema oscuro */
+.cyber-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image: linear-gradient(180deg, rgba(5, 11, 20, 0.55) 0%, rgba(5, 11, 20, 0.82) 55%, rgba(5, 11, 20, 0.95) 100%),
+    url("/bg-cyber.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.dark select option { background-color: #0b1626; color: #e2e8f0; }
+
+/* Panel de cristal (tarjetas, menú, barra inferior) */
+@utility glass {
+  @apply border border-slate-200 bg-white shadow-sm
+    dark:border-cyan-300/15 dark:bg-slate-900/45 dark:shadow-[0_0_40px_-18px_rgba(34,211,238,0.45)] dark:backdrop-blur-xl;
+}
+
+@utility field {
+  @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900
+    placeholder:text-slate-400 transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-500/20 focus:outline-none
+    dark:border-cyan-300/15 dark:bg-slate-950/50 dark:text-slate-100 dark:placeholder:text-slate-500
+    dark:focus:border-cyan-400 dark:focus:ring-cyan-400/20;
+}
+
+@utility field-error {
+  @apply border-rose-400 focus:border-rose-500 focus:ring-rose-500/20 dark:border-rose-500/60;
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition
+    focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500/40 disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+@utility btn-primary {
+  @apply btn bg-emerald-600 text-white shadow-sm hover:bg-emerald-500
+    dark:bg-lime-400 dark:font-semibold dark:text-slate-950 dark:shadow-[0_0_24px_-4px_rgba(163,230,53,0.55)] dark:hover:bg-lime-300;
+}
+
+@utility btn-secondary {
+  @apply btn border border-slate-300 bg-white text-slate-700 hover:bg-slate-50
+    dark:border-cyan-300/20 dark:bg-slate-900/50 dark:text-slate-200 dark:hover:bg-cyan-400/10;
+}
+
+@utility btn-ghost {
+  @apply btn text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-cyan-400/10;
+}
+
+@utility btn-danger {
+  @apply btn bg-rose-600 text-white hover:bg-rose-500;
+}

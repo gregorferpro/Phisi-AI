@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-10-28T15:42:51+00:00",
+  "model": "Regresión Logística",
+  "model_sha256": "f8198cdc0c78257cb3024d943551a36541f4cfaf0ddc5e2ad2293624f0d3fccb",
+  "note": "Correos sintéticos de demostración; no son métricas de rendimiento.",
+  "results": [
+    {
+      "id": "demo-sospechoso",
+      "expected": "phishing",
+      "predicted": "phishing",
+      "matches_expected": true,
+      "phishing_probability": 0.9444,
+      "risk_level": "alto",
+      "top_phishing_terms": [
+        {
+          "term": "click",
+          "weight": 0.9008
+        },
+        {
+          "term": "account",
+          "weight": 0.8711
+        },
+        {
+          "term": "suspended",
+          "weight": 0.4401
+        },
+        {
+          "term": "verify",
+          "weight": 0.2822
+        },
+        {
+          "term": "numtoken hours",
+          "weight": 0.282
+        },
+        {
+          "term": "hours",
+          "weight": 0.2675
+        }
+      ],
+      "top_legitimate_terms": [
+        {
+          "term": "urltoken",
+          "weight": -0.6452
+        },
+        {
+          "term": "activity",
+          "weight": -0.2144
+        },
+        {
+          "term": "access",
+          "weight": -0.2025
+        },
+        {
+          "term": "team",
+          "weight": -0.1723
+        },
+        {
+          "term": "closed",
+          "weight": -0.1312
+        },
+        {
+          "term": "information urltoken",
+          "weight": -0.1289
+        }
+      ]
+    },
+    {
+      "id": "demo-legitimo",
+      "expected": "legitimo",
+      "predicted": "legitimo",
+      "matches_expected": true,
+      "phishing_probability": 0.01,
+      "risk_level": "bajo",
+      "top_phishing_terms": [
+        {
+          "term": "best",
+          "weight": 0.4139
+        },
+        {
+          "term": "results",
+          "weight": 0.3136
+        },
+        {
+          "term": "hi",
+          "weight": 0.222
+        },
+        {
+          "term": "numtoken",
+          "weight": 0.1618
+        },
+        {
+          "term": "best regards",
+          "weight": 0.107
+        },
+        {
+          "term": "numtoken bring",
+          "weight": 0.0009
+        }
+      ],
+      "top_legitimate_terms": [
+        {
+          "term": "meeting",
+          "weight": -0.9388
+        },
+        {
+          "term": "project",
+          "weight": -0.6495
+        },
+        {
+          "term": "let know",
+          "weight": -0.4662
+        },
+        {
+          "term": "thursday",
+          "weight": -0.4471
+        },
+        {
+          "term": "model",
+          "weight": -0.4317
+        },
+        {
+          "term": "moved",
+          "weight": -0.4204
+        }
+      ]
+    }
+  ]
+}

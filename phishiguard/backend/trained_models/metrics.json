@@ -1,0 +1,77 @@
+{
+  "generated_at": "2026-10-28T15:32:17+00:00",
+  "model_key": "logistic_regression",
+  "model_name": "Regresión Logística",
+  "model_sha256": "f8198cdc0c78257cb3024d943551a36541f4cfaf0ddc5e2ad2293624f0d3fccb",
+  "trained_at": "2026-10-28T15:32:07+00:00",
+  "test_set": {
+    "file": "test_split.csv",
+    "records": 3505,
+    "class_distribution": {
+      "legitimo": 2196,
+      "phishing": 1309
+    }
+  },
+  "decision_threshold": 0.5,
+  "positive_class": "phishing",
+  "accuracy": 0.9823,
+  "precision": 0.9837,
+  "recall": 0.9687,
+  "f1": 0.9761,
+  "confusion_matrix": {
+    "labels": [
+      "legitimo",
+      "phishing"
+    ],
+    "matrix": [
+      [
+        2175,
+        21
+      ],
+      [
+        41,
+        1268
+      ]
+    ],
+    "true_negatives": 2175,
+    "false_positives": 21,
+    "false_negatives": 41,
+    "true_positives": 1268
+  },
+  "false_positives": 21,
+  "false_negatives": 41,
+  "false_positive_rate": 0.0096,
+  "false_negative_rate": 0.0313,
+  "classification_report": {
+    "legitimo": {
+      "precision": 0.9814981949458483,
+      "recall": 0.9904371584699454,
+      "f1-score": 0.985947416137806,
+      "support": 2196.0
+    },
+    "phishing": {
+      "precision": 0.9837083010085338,
+      "recall": 0.9686783804430863,
+      "f1-score": 0.9761354888375674,
+      "support": 1309.0
+    },
+    "accuracy": 0.9823109843081312,
+    "macro avg": {
+      "precision": 0.9826032479771911,
+      "recall": 0.9795577694565158,
+      "f1-score": 0.9810414524876867,
+      "support": 3505.0
+    },
+    "weighted avg": {
+      "precision": 0.9823235954696873,
+      "recall": 0.9823109843081312,
+      "f1-score": 0.9822829902216826,
+      "support": 3505.0
+    }
+  },
+  "support": {
+    "legitimo": 2196,
+    "phishing": 1309
+  },
+  "roc_auc": 0.9974
+}

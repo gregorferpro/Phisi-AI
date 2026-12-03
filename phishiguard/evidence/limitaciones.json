@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-10-28T15:44:47+00:00",
+  "phishing_class_sample_random_state_42": [
+    "Protect your financial well-being. Purchase an Extended Auto Warranty for your Car today. CLICK HERE for a FREE no obligation quote. http://www.newnamedns.com/w",
+    "Â Â Dear Homeowner, Â *6.25% 30 Yr Fixed Rate Mortgage Interest rates are at their lowest point in 40 years! We help you find the best rate for your situation b",
+    "get your bills under control with monthly bill manager 98 / 99 look for a great program to get your bills under control . then look no futher , it is here and i",
+    "Dear Sir or MadamIn the past you have requested information on discounted products. We hope that you find this of interest. If you are not a smoker, and find th",
+    "unique - logos ! ( 328826018 ) our art team creates a custom logo for you , based on your needs . years of experience have taught us how to create a logo that m",
+    "Take Control Of Your Conference Calls Crystal Clear Conference CallsOnly 18 Cents Per Minute! (Anytime/Anywhere)No setup fees No contracts or monthly fees Call ",
+    "photos month family baby were . simple low was table . foot even , heart exercise two , noon . other car come . east only us . little drop middle eight form , c",
+    "i have a question about your website ? important news flash learn how sergio cruze the internet marketing genius made thousands of website owners filthy rich . ",
+    "Got Bad Credit???FIX IT!!!YES! Fix your OWN credit report with our easy to use software.No Attorney Fees!Simply download your way to good credit.Get rid of nega",
+    "request dear friend , no doubt i know you will be surprised to receive this proposal that i send to you , but not to cause you embarrassment . first i must intr"
+  ],
+  "spanish_synthetic_emails": {
+    "es_sospechoso": {
+      "subject": "URGENTE: su cuenta será suspendida",
+      "predicted": "phishing",
+      "phishing_probability": 0.7987,
+      "risk_level": "alto",
+      "recognized_terms": 7
+    },
+    "es_legitimo": {
+      "subject": "Reunión del proyecto",
+      "predicted": "phishing",
+      "phishing_probability": 0.5814,
+      "risk_level": "medio",
+      "recognized_terms": 11
+    }
+  }
+}

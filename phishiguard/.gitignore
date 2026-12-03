@@ -1,0 +1,21 @@
+# Python / backend
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/.env
+backend/.secret_key
+backend/*.db
+
+# Dataset descargable y datos procesados (se regeneran con los scripts)
+backend/data/raw/*.csv
+backend/data/processed/*.csv
+
+# Modelo entrenado: se regenera con scripts.train_model. Los .joblib usan pickle,
+# por lo que no deben distribuirse ni cargarse desde fuentes desconocidas.
+backend/trained_models/*.joblib
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env

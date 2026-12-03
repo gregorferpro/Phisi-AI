@@ -1,0 +1,31 @@
+# Python
+.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Secrets and local env
+.env
+**/.env
+**/.secret_key
+*.pem
+
+# Databases
+*.db
+database/*.db
+
+# Node / frontend build
+**/node_modules/
+**/dist/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large / regenerable ML artifacts (also ignored under phishiguard/)
+**/trained_models/*.joblib
+**/data/raw/*.csv
+**/data/processed/*.csv

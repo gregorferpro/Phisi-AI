@@ -1,0 +1,49 @@
+{
+  "source": {
+    "file_name": "Phishing_Email.csv",
+    "name": "Phishing Email Detection (Phishing_Email.csv)",
+    "author": "Usuario 'Cyber Cop' (subhajournal) en Kaggle",
+    "original_url": "https://www.kaggle.com/datasets/subhajournal/phishingemails",
+    "download_url": "https://huggingface.co/datasets/zefang-liu/phishing-email-dataset/resolve/main/Phishing_Email.csv",
+    "mirror": "https://huggingface.co/datasets/zefang-liu/phishing-email-dataset",
+    "license": "GNU LGPL 3.0 (según la ficha del espejo en Hugging Face)",
+    "language": "Inglés",
+    "sha256": "18ef4fff1acb8986f0ab01e83ede6025420c829656af5a377560fce17e153b97"
+  },
+  "imported_at": "2026-10-28T15:10:36+00:00",
+  "original_records": 18650,
+  "original_columns": [
+    "Unnamed: 0",
+    "Email Text",
+    "Email Type"
+  ],
+  "text_column": "Email Text",
+  "label_column": "Email Type",
+  "original_label_values": {
+    "Safe Email": 11322,
+    "Phishing Email": 7328
+  },
+  "removed": {
+    "empty_text": 19,
+    "unknown_label": 0,
+    "conflicting_duplicates": 533,
+    "duplicates": 577,
+    "total": 1129
+  },
+  "unknown_label_values": [],
+  "final_records": 17521,
+  "class_distribution": {
+    "legitimo": 10978,
+    "phishing": 6543
+  },
+  "class_percentage": {
+    "legitimo": 62.66,
+    "phishing": 37.34
+  },
+  "text_length_chars": {
+    "min": 4,
+    "median": 915,
+    "mean": 2863.2,
+    "max": 17036692
+  }
+}

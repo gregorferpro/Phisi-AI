@@ -1,0 +1,20 @@
+# API
+fastapi>=0.115
+uvicorn>=0.30
+pydantic>=2.7
+python-dotenv>=1.0
+cryptography>=43
+
+# Base de datos
+SQLAlchemy>=2.0
+
+# Inteligencia artificial
+scikit-learn>=1.5
+pandas>=2.2
+numpy>=1.26
+joblib>=1.4
+matplotlib>=3.8
+
+# Pruebas
+pytest>=8.0
+httpx2

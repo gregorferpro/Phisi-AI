@@ -1,0 +1,19 @@
+{
+  "_aviso": "DATOS DE DEMOSTRACIÓN SINTÉTICOS. Redactados a mano solo para probar la interfaz. No forman parte del dataset ni se usan para entrenar ni para calcular métricas.",
+  "emails": [
+    {
+      "id": "demo-sospechoso",
+      "expected": "phishing",
+      "sender": "security-alert@paypa1-support.com",
+      "subject": "Urgent: Your account has been suspended",
+      "body": "Dear Customer,\n\nWe detected unusual activity on your account and it has been temporarily suspended. To restore access, you must verify your identity within 24 hours.\n\nClick here to confirm your billing information: http://paypa1-verify-account.com/login\n\nIf you do not verify your account, it will be permanently closed.\n\nThank you,\nAccount Security Team"
+    },
+    {
+      "id": "demo-legitimo",
+      "expected": "legitimo",
+      "sender": "maria.lopez@university.edu",
+      "subject": "Project meeting moved to Thursday",
+      "body": "Hi team,\n\nThe AI project meeting has been moved to Thursday at 10:00 in room B-204. Please bring the updated slides and the results of the model evaluation so we can review them before the presentation.\n\nLet me know if you cannot attend.\n\nBest regards,\nMaria"
+    }
+  ]
+}
